@@ -13,7 +13,7 @@ A tournament management system for the African Nations League, featuring AI-powe
 - **User Onboarding**: Interactive guided tour for first-time users
 - **Responsive Design**: Built with shadcn/ui and Tailwind CSS
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -58,17 +58,17 @@ npm run dev
 
 ## 📋 UCT Assignment Requirements
 
-### Player Rating System ✅
+### Player Rating System 
 - Natural position: 50-100 (inclusive)
 - Other positions: 0-50 (inclusive)
 - Team rating = average of players' natural position ratings
 
-### Tournament Structure ✅
+### Tournament Structure 
 - 8 teams minimum for Quarter Finals
 - Automatic bracket progression
 - Winner advancement logic
 
-### Features Implemented ✅
+### Features Implemented 
 - Player auto-generation with proper ratings
 - Federation management
 - Match simulation with AI commentary
@@ -76,7 +76,7 @@ npm run dev
 - Real-time bracket updates
 - Public match detail pages
 
-## 🔐 Marker Access
+##  Marker Access
 
 **Firebase Console Access Granted:**
 - ammarcanani@gmail.com (Editor)
