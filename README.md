@@ -2,7 +2,7 @@
 
 A tournament management system for the African Nations League, featuring AI-powered match commentary, real-time bracket tracking, and federation management.
 
-## 🎯 Features
+##  Features
 
 - **Tournament Management**: Quarter Finals → Semi Finals → Final bracket system
 - **AI Match Commentary**: GPT-powered structured commentary with key moments, player of match, and tactical analysis
